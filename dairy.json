@@ -1,0 +1,54 @@
+{
+  "customers": [
+    {
+      "id": 1,
+      "name": "Ahmed Raza",
+      "phone": "0301-1111111",
+      "rate": 220.0
+    },
+    {
+      "id": 2,
+      "name": "Fatima Bibi",
+      "phone": "0302-2222222",
+      "rate": 220.0
+    },
+    {
+      "id": 3,
+      "name": "Chaudhry Aslam",
+      "phone": "0303-3333333",
+      "rate": 210.0
+    }
+  ],
+  "deliveries": [
+    {
+      "id": 1,
+      "customer_id": 1,
+      "date": "2026-11-27",
+      "session": "morning",
+      "litres": 2.5
+    },
+    {
+      "id": 2,
+      "customer_id": 1,
+      "date": "2026-11-27",
+      "session": "evening",
+      "litres": 2.0
+    },
+    {
+      "id": 3,
+      "customer_id": 2,
+      "date": "2026-11-27",
+      "session": "morning",
+      "litres": 3.0
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "customer_id": 1,
+      "amount": 5000.0,
+      "date": "2026-11-01",
+      "note": "Advance"
+    }
+  ]
+}

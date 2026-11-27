@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card">
+  <h2>Monthly bill — {{ bill.customer.name }} ({{ month }})</h2>
+  <table>
+    <tbody>
+      <tr><th>Morning litres</th><td class="num">{{ bill.litres.morning }}</td></tr>
+      <tr><th>Evening litres</th><td class="num">{{ bill.litres.evening }}</td></tr>
+      <tr><th>Total litres</th><td class="num">{{ bill.litres.total }}</td></tr>
+      <tr><th>Rate per litre</th><td class="num">Rs {{ bill.rate }}</td></tr>
+      <tr><th>Gross amount</th><td class="num">Rs {{ '%.2f'|format(bill.gross) }}</td></tr>
+      <tr><th>Paid this month</th><td class="num">Rs {{ '%.2f'|format(bill.paid) }}</td></tr>
+      <tr><th>Amount due</th><td class="num"><strong>Rs {{ '%.2f'|format(bill.due) }}</strong></td></tr>
+    </tbody>
+  </table>
+  <a class="btn secondary" href="{{ url_for('index') }}">Back</a>
+</div>
+{% endblock %}
